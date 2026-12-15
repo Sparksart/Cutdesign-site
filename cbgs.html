@@ -16,59 +16,6 @@
   <title>CUTDESIGN — CBGS</title>
   <link rel="stylesheet" href="assets/css/styles.css">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
-  <style>
-    /* CBGS lobby: page-specific styles, built on the site's theme variables */
-    .lobby-hero {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 36px;
-      align-items: center;
-      padding: 28px 22px 34px;
-    }
-    .lobby-hero .eyebrow { color: var(--accent-cbgs); }
-    .lobby-hero h1 { font-size: clamp(2rem, 5vw, 3.6rem); }
-    .paths {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      max-width: 560px;
-    }
-    .path {
-      padding: 18px;
-      border-radius: 16px;
-      background: var(--list-item-bg);
-    }
-    .path h3 { font-size: 1.02rem; letter-spacing: 0; margin-bottom: 4px; }
-    .path p { margin: 0; font-size: .95rem; color: var(--muted); }
-    .lobby-art { width: 100%; height: auto; display: block; color: var(--text); }
-    .lobby-art .proposed { stroke: var(--accent-cbgs); }
-    .lobby-art .current { stroke: var(--muted); }
-    .lobby-art .fill-panel { fill: var(--panel); }
-    .lobby-art .caption { fill: var(--muted); font: 15px Inter, system-ui, sans-serif; }
-    .cbgs-intro .eyebrow { color: var(--accent-cbgs); }
-    .cbgs-intro p.lead { margin-top: 12px; }
-    .upgrade-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 22px; }
-    .upgrade { padding: 24px; display: flex; flex-direction: column; gap: 10px; }
-    .upgrade svg { width: 100%; height: 110px; display: block; color: var(--text); margin-bottom: 8px; }
-    .upgrade svg .proposed { stroke: var(--accent-cbgs); }
-    .upgrade svg .current { stroke: var(--muted); }
-    .upgrade svg .solid { fill: var(--text); }
-    .upgrade h3 { font-size: 1.3rem; }
-    .upgrade p { margin: 0; color: var(--muted); }
-    .lobby-actions { margin-top: 26px; }
-    .btn.cbgs {
-      background: var(--accent-cbgs);
-      color: #ffffff;
-    }
-    :root[data-theme="dark"] .btn.cbgs { color: #0b0d10; }
-    @media (min-width: 760px) {
-      .lobby-hero { padding: 44px 38px; }
-      .upgrade-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-    }
-    @media (min-width: 1024px) {
-      .lobby-hero { grid-template-columns: 1fr 1fr; gap: 48px; }
-    }
-  </style>
 </head>
 <body data-page="cbgs">
   <header class="site-header">
@@ -107,8 +54,8 @@
 
       <div class="hero">
         <div class="lobby-hero">
-          <div style="display: flex; flex-direction: column; gap: 18px">
-            <div class="eyebrow">Cut + Design</div>
+          <div class="hero-text">
+            <div class="eyebrow page-eyebrow">Cut + Design</div>
             <h1>We don't reinvent the wheel.<br>We ask why it's round.</h1>
             <p class="lead">Two paths, one practice: improve what has already proven itself, and build from scratch when it's needed.</p>
             <div class="paths">
@@ -122,44 +69,44 @@
               </div>
             </div>
           </div>
-          <svg class="lobby-art" viewBox="0 0 620 260" role="img" aria-label="Knife outline: the current edge dashed, the improved profile solid">
+          <svg class="line-art" viewBox="0 0 620 260" role="img" aria-label="Knife outline: the current edge dashed, the improved profile solid">
             <path class="fill-panel" d="M440 78 L140 80 Q70 84 22 138 Q130 176 300 176 L440 176 Z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
-            <path class="current" d="M22 138 Q140 166 300 186 L440 190" fill="none" stroke-width="2" stroke-dasharray="6 7"></path>
-            <path class="proposed" d="M22 138 Q130 176 300 176 L440 176" fill="none" stroke-width="5" stroke-linecap="round"></path>
+            <path class="soft" d="M22 138 Q140 166 300 186 L440 190" fill="none" stroke-width="2" stroke-dasharray="6 7"></path>
+            <path class="accent" d="M22 138 Q130 176 300 176 L440 176" fill="none" stroke-width="5" stroke-linecap="round"></path>
             <rect x="440" y="80" width="160" height="96" rx="22" fill="currentColor"></rect>
             <text class="caption" x="300" y="236" text-anchor="middle">Current – dashed · Proposed – solid</text>
           </svg>
         </div>
       </div>
 
-      <section class="section cbgs-intro">
-        <div class="eyebrow">CBGS · Blade Geometry Shaper</div>
-        <h2 style="margin-top: 10px">Your knife. A better version.</h2>
+      <section class="section section-intro">
+        <div class="eyebrow page-eyebrow">CBGS · Blade Geometry Shaper</div>
+        <h2>Your knife. A better version.</h2>
         <p class="lead">Three places where an existing knife can improve.</p>
 
-        <div class="upgrade-grid">
-          <div class="card upgrade">
+        <div class="clean-grid">
+          <div class="card clean-card">
             <svg viewBox="0 0 240 110" aria-hidden="true">
-              <path class="current" d="M10 70 Q60 92 150 92 L200 92" fill="none" stroke-width="2" stroke-dasharray="5 6"></path>
-              <path class="proposed" d="M10 70 Q50 100 140 100 L200 100" fill="none" stroke-width="4" stroke-linecap="round"></path>
+              <path class="soft" d="M10 70 Q60 92 150 92 L200 92" fill="none" stroke-width="2" stroke-dasharray="5 6"></path>
+              <path class="accent" d="M10 70 Q50 100 140 100 L200 100" fill="none" stroke-width="4" stroke-linecap="round"></path>
               <path d="M10 70 Q40 40 90 36 L200 34" fill="none" stroke="currentColor" stroke-width="2"></path>
               <rect class="solid" x="200" y="34" width="34" height="58" rx="10"></rect>
             </svg>
             <h3>Blade profile</h3>
             <p>Matched to the way you cut.</p>
           </div>
-          <div class="card upgrade">
+          <div class="card clean-card">
             <svg viewBox="0 0 240 110" aria-hidden="true">
               <path d="M30 40 Q120 26 210 40 Q226 55 210 70 Q120 84 30 70 Q18 55 30 40 Z" fill="none" stroke="currentColor" stroke-width="2.5"></path>
-              <path class="proposed" d="M70 72 Q80 84 92 72 M100 74 Q112 86 124 74 M132 72 Q144 84 156 72" fill="none" stroke-width="3" stroke-linecap="round"></path>
+              <path class="accent" d="M70 72 Q80 84 92 72 M100 74 Q112 86 124 74 M132 72 Q144 84 156 72" fill="none" stroke-width="3" stroke-linecap="round"></path>
             </svg>
             <h3>Handle</h3>
             <p>Fitted to your hand.</p>
           </div>
-          <div class="card upgrade">
+          <div class="card clean-card">
             <svg viewBox="0 0 240 110" aria-hidden="true">
               <path d="M40 14 Q41 70 54 96 L26 96 Q39 70 40 14 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
-              <path class="proposed" d="M120 14 L134 96 L106 96 Z" fill="none" stroke-width="3" stroke-linejoin="round"></path>
+              <path class="accent" d="M120 14 L134 96 L106 96 Z" fill="none" stroke-width="3" stroke-linejoin="round"></path>
               <path d="M200 14 Q218 50 214 96 L186 96 Q182 50 200 14 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
             </svg>
             <h3>Cross section</h3>
@@ -167,8 +114,8 @@
           </div>
         </div>
 
-        <div class="actions lobby-actions">
-          <a class="btn cbgs" href="about.html">Start with your knife</a>
+        <div class="actions clean-actions">
+          <a class="btn solid" href="about.html">Start with your knife</a>
           <a class="btn" href="library.html">How it works</a>
         </div>
       </section>
