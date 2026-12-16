@@ -620,3 +620,9 @@ a.clean-card:hover { transform: translateY(-2px); }
 
 /* Larger, easier-to-read intro text in page heroes */
 .lobby-hero p.lead { font-size: clamp(1.05rem, 1.9vw, 1.25rem); line-height: 1.55; }
+
+/* Body text a little larger (headings unchanged) */
+.lobby-hero p.lead { font-size: clamp(1.15rem, 2vw, 1.35rem); }
+.section-intro p.lead { font-size: clamp(1.1rem, 2vw, 1.3rem); }
+.clean-card p, .clean-card li { font-size: 1.08rem; line-height: 1.6; }
+.path p { font-size: 1.05rem; }
