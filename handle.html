@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('cutdesign-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CBGS handle: fitted to your hand, not an average one. Past prototype, coming soon.">
+  <title>CUTDESIGN — CBGS Handle</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261216a">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body data-page="cbgs">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-nav="home">
+        <span class="brand-mark">CD</span>
+        <span>CUTDESIGN</span>
+      </a>
+      <div class="nav-cluster">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav" id="navToggle">Menu</button>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="cbgs.html" data-nav="cbgs">CBGS</a>
+          <a href="kidney.html" data-nav="kidney">Kidney Project</a>
+          <a href="diamonds.html" data-nav="diamonds">Diamonds</a>
+          <a href="library.html" data-nav="library">Library</a>
+          <a href="about.html" data-nav="about">About</a>
+        </nav>
+        <div class="theme-toggle" id="themeToggle" role="group" aria-label="Theme">
+          <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme">
+            <span aria-hidden="true">&#9789;</span>
+          </button>
+          <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="true" aria-label="Light theme">
+            <span aria-hidden="true">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a><span>/</span><a href="cbgs.html">CBGS</a><span>/</span><span class="current">Handle</span>
+      </nav>
+
+      <div class="hero">
+        <div class="lobby-hero">
+          <div class="hero-text">
+            <div class="eyebrow page-eyebrow">CBGS · Handle · Past prototype, coming soon</div>
+            <h1>Handle, fitted to your hand.</h1>
+            <p class="lead">Most handles are made for an average hand. Yours isn&#39;t average.</p>
+            <div class="actions">
+              <a class="btn" href="cbgs.html">Back to CBGS</a>
+            </div>
+          </div>
+          <svg class="line-art" viewBox="0 0 620 240" role="img" aria-label="Knife handle outline: a standard straight handle dashed, a handle shaped to the fingers solid">
+            <path class="soft" d="M120 80 L560 80 Q590 80 590 120 Q590 160 560 160 L120 160" fill="none" stroke-width="2" stroke-dasharray="6 7"></path>
+            <path class="accent" d="M120 74 L540 70 Q596 72 596 120 Q596 170 540 172 L470 168 Q450 186 430 168 Q410 186 390 168 Q370 186 350 168 Q330 186 310 168 L120 166" fill="none" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"></path>
+            <path d="M20 96 L120 74 L120 166 L20 150 Z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+            <text class="caption" x="360" y="222" text-anchor="middle">Average handle – dashed · Your hand – solid</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container">&copy; 2026 CUTDESIGN · Yossi Atuar</div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
