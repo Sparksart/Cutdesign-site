@@ -660,3 +660,30 @@ a.clean-card:hover { transform: translateY(-2px); }
   .brand-logo { height: 62px; }
   .brand-name { font-size: 1.6rem; }
 }
+
+/* Larger logo and wordmark */
+.brand-logo { height: 96px; }
+.brand-name { font-size: 2.4rem; }
+@media (max-width: 759px) {
+  .brand { gap: 8px; }
+  .brand-logo { height: 80px; }
+  .brand-name { font-size: 2.2rem; }
+}
+@media (max-width: 379px) {
+  .brand-logo { height: 66px; }
+  .brand-name { font-size: 1.8rem; }
+}
+
+/* Phone header: logo and name on row 1, Menu and theme buttons on row 2 */
+@media (max-width: 759px) {
+  .site-header { position: relative; }
+  .header-inner { flex-wrap: wrap; row-gap: 6px; padding: 12px 0 8px; }
+  .brand { flex-basis: 100%; }
+  .brand-logo { height: 96px; }
+  .brand-name { font-size: 2.7rem; }
+  .nav-cluster { flex-basis: 100%; flex-direction: row; justify-content: space-between; align-items: center; }
+}
+@media (max-width: 379px) {
+  .brand-logo { height: 84px; }
+  .brand-name { font-size: 2.3rem; }
+}
