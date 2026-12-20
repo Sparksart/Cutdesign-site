@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('cutdesign-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CBGS questions and answers.">
+  <title>CUTDESIGN — CBGS questions and answers</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261216a">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body data-page="cbgs">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-nav="home">
+        <span class="brand-mark">CD</span>
+        <span>CUTDESIGN</span>
+      </a>
+      <div class="nav-cluster">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav" id="navToggle">Menu</button>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="cbgs.html" data-nav="cbgs">CBGS</a>
+          <a href="kidney.html" data-nav="kidney">Kidney Project</a>
+          <a href="diamonds.html" data-nav="diamonds">Diamonds</a>
+          <a href="library.html" data-nav="library">Library</a>
+          <a href="about.html" data-nav="about">About</a>
+        </nav>
+        <div class="theme-toggle" id="themeToggle" role="group" aria-label="Theme">
+          <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme">
+            <span aria-hidden="true">&#9789;</span>
+          </button>
+          <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="true" aria-label="Light theme">
+            <span aria-hidden="true">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a><span>/</span><a href="cbgs.html">CBGS</a><span>/</span><span class="current">Questions</span>
+      </nav>
+
+      <div class="hero">
+        <div class="lobby-hero">
+          <div class="hero-text">
+            <div class="eyebrow page-eyebrow">CBGS · Questions and answers</div>
+            <h1>Questions and answers</h1>
+          </div>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="clean-grid two">
+          <div class="card clean-card">
+            <h3>Why don&#39;t you make the tool?</h3>
+            <p>Production and shipping are expensive. Making it locally is much cheaper for you.</p>
+          </div>
+        </div>
+        <div class="actions clean-actions">
+          <a class="btn" href="cbgs.html">Back to CBGS</a>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container">&copy; 2026 CUTDESIGN · Yossi Atuar</div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
