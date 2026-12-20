@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <script>
+    (function () {
+      try {
+        if (localStorage.getItem('cutdesign-theme') === 'dark') {
+          document.documentElement.setAttribute('data-theme', 'dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How CBGS works: from two photos of your knife to an agreed profile and the tool to reshape it.">
+  <title>CUTDESIGN — How CBGS works</title>
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261216a">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+</head>
+<body data-page="cbgs">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" data-nav="home">
+        <span class="brand-mark">CD</span>
+        <span>CUTDESIGN</span>
+      </a>
+      <div class="nav-cluster">
+        <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav" id="navToggle">Menu</button>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html" data-nav="home">Home</a>
+          <a href="cbgs.html" data-nav="cbgs">CBGS</a>
+          <a href="kidney.html" data-nav="kidney">Kidney Project</a>
+          <a href="diamonds.html" data-nav="diamonds">Diamonds</a>
+          <a href="library.html" data-nav="library">Library</a>
+          <a href="about.html" data-nav="about">About</a>
+        </nav>
+        <div class="theme-toggle" id="themeToggle" role="group" aria-label="Theme">
+          <button class="theme-option" type="button" data-theme-choice="dark" aria-pressed="false" aria-label="Dark theme">
+            <span aria-hidden="true">&#9789;</span>
+          </button>
+          <button class="theme-option" type="button" data-theme-choice="light" aria-pressed="true" aria-label="Light theme">
+            <span aria-hidden="true">&#9728;</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="page">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Home</a><span>/</span><a href="cbgs.html">CBGS</a><span>/</span><span class="current">How it works</span>
+      </nav>
+
+      <div class="hero">
+        <div class="lobby-hero">
+          <div class="hero-text">
+            <div class="eyebrow page-eyebrow">CBGS · How it works</div>
+            <h1>From two photos to your own profile.</h1>
+            <p class="lead">You send two photos of your knife. We propose the smallest change that fits the way you cut. You decide, and we produce the tool to make it happen.</p>
+            <div class="actions">
+              <a class="btn solid" href="photograph-your-knife.html">Start with your knife</a>
+              <a class="btn" href="cbgs.html">Back to CBGS</a>
+            </div>
+          </div>
+          <svg class="line-art" viewBox="0 0 620 240" role="img" aria-label="Knife outline: the factory edge profile dashed, a reshaped profile solid">
+            <path class="soft" d="M22 138 Q140 166 300 186 L440 190" fill="none" stroke-width="2" stroke-dasharray="6 7"></path>
+            <path class="accent" d="M22 138 Q130 176 300 176 L440 176" fill="none" stroke-width="5" stroke-linecap="round"></path>
+            <path d="M22 138 Q70 84 140 80 L440 78" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"></path>
+            <rect x="440" y="80" width="160" height="96" rx="22" fill="currentColor"></rect>
+            <text class="caption" x="300" y="226" text-anchor="middle">Factory profile – dashed · Your profile – solid</text>
+          </svg>
+        </div>
+      </div>
+
+      <section class="section">
+        <div class="clean-grid four">
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 1</div>
+            <h3>Photograph your knife</h3>
+            <p>Two photos from the same position: one lit from behind, one lit from the front.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 2</div>
+            <h3>We read the outline</h3>
+            <p>The system extracts your blade&#39;s shape from the photos. You see your photo with the detected outline on top.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 3</div>
+            <h3>We recommend a direction</h3>
+            <p>Based on your knife, we suggest which way to take it and show you the target profiles.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 4</div>
+            <h3>You choose a profile</h3>
+            <p>Pick the target profile you want to continue with.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 5</div>
+            <h3>We find the smallest change</h3>
+            <p>We calculate the smallest change from your current knife to the chosen profile, and show both on top of each other, with what comes off marked.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 6</div>
+            <h3>Approve or fine-tune</h3>
+            <p>Approve it as it is, or adjust it yourself and watch the view update. You can always return to the original proposal.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 7</div>
+            <h3>Your agreed profile</h3>
+            <p>You get a summary with the values and the version you approved. That version is locked, and we produce your tool to match it exactly.</p>
+          </div>
+          <div class="card clean-card">
+            <div class="eyebrow card-eyebrow">Step 8</div>
+            <h3>Reshape it yourself</h3>
+            <p>With the tool in hand, you reshape your knife to the profile you approved.</p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <footer class="footer">
+    <div class="container">&copy; 2026 CUTDESIGN · Yossi Atuar</div>
+  </footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
