@@ -629,7 +629,8 @@ a.clean-card:hover { transform: translateY(-2px); }
 
 /* Logo mark and serif wordmark in the header */
 .brand { gap: 10px; }
-.brand-logo { height: 44px; width: auto; display: block; }
+.brand-logo { height: 64px; width: auto; display: block; }
+@media (max-width: 759px) { .brand-logo { height: 52px; } }
 .brand-name {
   font-family: "Cormorant Garamond", Garamond, "Times New Roman", serif;
   font-weight: 600;
