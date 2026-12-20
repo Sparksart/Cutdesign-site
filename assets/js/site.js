@@ -55,4 +55,15 @@ document.addEventListener('DOMContentLoaded', () => {
       storeTheme(choice);
     });
   });
+  // Full logo window: opens from the header logo mark
+  const logoOpen = document.getElementById('logoOpen');
+  const logoDialog = document.getElementById('logoDialog');
+  const logoClose = document.getElementById('logoClose');
+  if (logoOpen && logoDialog && typeof logoDialog.showModal === 'function') {
+    logoOpen.addEventListener('click', () => logoDialog.showModal());
+    if (logoClose) logoClose.addEventListener('click', () => logoDialog.close());
+    logoDialog.addEventListener('click', (event) => {
+      if (event.target === logoDialog) logoDialog.close();
+    });
+  }
 });

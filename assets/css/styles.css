@@ -687,3 +687,15 @@ a.clean-card:hover { transform: translateY(-2px); }
   .brand-logo { height: 84px; }
   .brand-name { font-size: 2.3rem; }
 }
+
+/* Logo button and full-logo window */
+.brand-logo-btn { background: none; border: 0; padding: 0; margin: 0; cursor: zoom-in; display: block; color: inherit; }
+.brand-logo-btn:focus-visible { outline: 2px solid var(--page-accent); outline-offset: 4px; border-radius: 8px; }
+.brand-name:hover { color: inherit; }
+.logo-dialog {
+  border: 0; padding: 20px; border-radius: 22px; background: #ffffff;
+  width: min(92vw, 520px); box-shadow: var(--shadow);
+}
+.logo-dialog::backdrop { background: rgba(10, 12, 16, .6); }
+.logo-dialog img { width: 100%; height: auto; display: block; }
+.logo-dialog .logo-close { display: block; margin: 12px auto 0; background: #f2eee5; color: #16181c; }

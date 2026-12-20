@@ -17,16 +17,18 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&display=swap">
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261220h">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261220i">
   <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
 </head>
 <body data-page="library">
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand" data-nav="home">
-        <img class="brand-logo" src="assets/images/logo-mark.png" alt="" width="68" height="60">
-        <span class="brand-name">Cutdesign</span>
-      </a>
+      <div class="brand">
+        <button type="button" class="brand-logo-btn" id="logoOpen" aria-label="Show the full Cutdesign logo" aria-haspopup="dialog">
+          <img class="brand-logo" src="assets/images/logo-mark.png" alt="" width="68" height="60">
+        </button>
+        <a href="index.html" class="brand-name" data-nav="home">Cutdesign</a>
+      </div>
       <div class="nav-cluster">
         <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="siteNav" id="navToggle">Menu</button>
         <nav class="site-nav" id="siteNav">
@@ -67,6 +69,10 @@
   <footer class="footer">
     <div class="container">&copy; 2026 CUTDESIGN · Yossi Atuar</div>
   </footer>
-  <script src="assets/js/site.js"></script>
+  <dialog class="logo-dialog" id="logoDialog" aria-label="Cutdesign logo">
+    <img src="assets/images/logo-full.jpg" alt="Cutdesign logo: blade mark, Cutdesign, חיתוך עיצוב" width="684" height="845">
+    <button type="button" class="btn logo-close" id="logoClose">Close</button>
+  </dialog>
+  <script src="assets/js/site.js?v=20261220a"></script>
 </body>
 </html>
