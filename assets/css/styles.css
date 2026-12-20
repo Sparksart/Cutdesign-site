@@ -699,3 +699,14 @@ a.clean-card:hover { transform: translateY(-2px); }
 .logo-dialog::backdrop { background: rgba(10, 12, 16, .6); }
 .logo-dialog img { width: 100%; height: auto; display: block; }
 .logo-dialog .logo-close { display: block; margin: 12px auto 0; background: #f2eee5; color: #16181c; }
+
+/* Home page: large logo as the opening; no logo or name in the header */
+.brand-hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px;padding:10px 20px 30px}
+.brand-hero-title{margin:0;line-height:0}
+.brand-hero-logo{width:min(78vw,380px);height:auto;display:block}
+.brand-hero .lead{margin:0;max-width:30ch}
+.brand-hero .actions{justify-content:center}
+:root[data-theme="dark"] .brand-hero-logo{filter:invert(1)}
+body[data-page="home"] .site-header .brand{display:none}
+body[data-page="home"] .header-inner{justify-content:flex-end}
+@media (max-width:759px){body[data-page="home"] .header-inner{padding:8px 0 0;min-height:0}body[data-page="home"] .page{padding-top:4px}}
