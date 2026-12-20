@@ -626,3 +626,15 @@ a.clean-card:hover { transform: translateY(-2px); }
 .section-intro p.lead { font-size: clamp(1.1rem, 2vw, 1.3rem); }
 .clean-card p, .clean-card li { font-size: 1.08rem; line-height: 1.6; }
 .path p { font-size: 1.05rem; }
+
+/* Logo mark and serif wordmark in the header */
+.brand { gap: 10px; }
+.brand-logo { height: 44px; width: auto; display: block; }
+.brand-name {
+  font-family: "Cormorant Garamond", Garamond, "Times New Roman", serif;
+  font-weight: 600;
+  font-size: 1.85rem;
+  letter-spacing: .01em;
+  line-height: 1;
+}
+:root[data-theme="dark"] .brand-logo { filter: invert(1); }
