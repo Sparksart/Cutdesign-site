@@ -639,3 +639,24 @@ a.clean-card:hover { transform: translateY(-2px); }
   line-height: 1;
 }
 :root[data-theme="dark"] .brand-logo { filter: invert(1); }
+
+/* Phone menu: larger button and links */
+@media (max-width: 759px) {
+  .nav-toggle { font-size: 1.2rem; font-weight: 600; min-height: 48px; padding: 10px 14px; }
+  .site-nav a { font-size: 1.25rem; padding: 12px 0; }
+}
+@media (max-width: 759px) {
+  .header-inner { align-items: center; }
+  .brand { flex-shrink: 0; }
+  .nav-cluster { flex-direction: column; align-items: flex-end; gap: 6px; }
+  .site-nav.open {
+    position: absolute; left: 0; right: 0; top: 100%;
+    background: var(--bg);
+    padding: 4px 24px 18px; align-items: flex-start; box-shadow: var(--shadow);
+  }
+}
+
+@media (max-width: 379px) {
+  .brand-logo { height: 62px; }
+  .brand-name { font-size: 1.6rem; }
+}
