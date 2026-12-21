@@ -710,3 +710,7 @@ a.clean-card:hover { transform: translateY(-2px); }
 body[data-page="home"] .site-header .brand{display:none}
 body[data-page="home"] .header-inner{justify-content:flex-end}
 @media (max-width:759px){body[data-page="home"] .header-inner{padding:8px 0 0;min-height:0}body[data-page="home"] .page{padding-top:4px}}
+.story{max-width:68ch}
+.story h2{margin:.2em 0 .6em}
+.story-body p{margin:0 0 1em;line-height:1.7}
+.story-body p:last-child{font-weight:600;margin-bottom:0}
