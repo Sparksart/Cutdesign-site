@@ -714,3 +714,11 @@ body[data-page="home"] .header-inner{justify-content:flex-end}
 .story h2{margin:.2em 0 .6em}
 .story-body p{margin:0 0 1em;line-height:1.7}
 .story-body p:last-child{font-weight:600;margin-bottom:0}
+.budget .story-body p:last-child{font-weight:400}
+.budget-table{width:100%;border-collapse:collapse;margin-top:.6em}
+.budget-table th,.budget-table td{text-align:left;vertical-align:top;padding:.8em 0;border-bottom:1px solid var(--line);font-weight:600}
+.budget-table td{text-align:right;white-space:nowrap;padding-left:1em}
+.budget-table th span{display:block;font-weight:400;color:var(--muted);font-size:.92em;margin-top:.2em;line-height:1.5}
+.budget-table .subtotal th,.budget-table .subtotal td{border-top:2px solid var(--line)}
+.budget-table .total th,.budget-table .total td{font-size:1.15em;border-bottom:none}
+.budget-note{color:var(--muted);font-size:.92em;margin-top:.8em}
