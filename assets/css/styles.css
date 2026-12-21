@@ -722,3 +722,4 @@ body[data-page="home"] .header-inner{justify-content:flex-end}
 .budget-table .subtotal th,.budget-table .subtotal td{border-top:2px solid var(--line)}
 .budget-table .total th,.budget-table .total td{font-size:1.15em;border-bottom:none}
 .budget-note{color:var(--muted);font-size:.92em;margin-top:.8em}
+.known .story-body p:last-child{font-weight:600}
